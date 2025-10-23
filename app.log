@@ -1,0 +1,8 @@
+Line 1: system started
+Line 2: error connecting to database
+Line 3: user login successful
+Line 4: error reading config
+Line 5: backup completed
+Line 6: error writing log
+Line 7: system shutdown
+Line 8: ERROR writing log
